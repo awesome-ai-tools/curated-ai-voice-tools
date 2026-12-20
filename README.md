@@ -95,6 +95,7 @@ Tools that transcribe spoken audio into text using AI.
 - **[WhisperX](https://github.com/m-bain/whisperX)** - Enhanced Whisper with word-level timestamps, speaker diarization, and voice activity detection. (Open Source)
 - **[Insanely Fast Whisper](https://github.com/Vaibhavs10/insanely-fast-whisper)** - Optimized Whisper inference pipeline achieving near-real-time transcription speeds. (Open Source)
 - **[Whisper.cpp](https://github.com/ggerganov/whisper.cpp)** - High-performance C/C++ port of OpenAI Whisper for efficient CPU-based inference. (Open Source)
+- **[ReMynd](https://remyndai.com/)** - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. (Commercial / Free Tier)
 
 ## Voice Cloning
 
