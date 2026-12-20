@@ -157,6 +157,7 @@ Platforms and APIs for building voice-enabled applications and conversational AI
 - **[Cartesia](https://cartesia.ai/)** - Ultra-fast voice API with streaming speech synthesis under 100ms latency for real-time applications. (Commercial / Free Tier)
 - **[Pipecat](https://github.com/pipecat-ai/pipecat)** - Open-source framework for building voice and multimodal conversational AI agents. (Open Source)
 - **[Deepgram Aura](https://deepgram.com/aura)** - Text-to-speech API optimized for real-time AI agent conversations with natural-sounding voices. (Commercial / Free Tier)
+- **[PTALK](https://en.ptalkai.com/)** - AI voice hardware OEM/ODM platform and multilingual conversational smart devices across nine languages, including interactive AI toys, audio guides, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. (Commercial)
 
 ## Podcast & Audio Tools
 
