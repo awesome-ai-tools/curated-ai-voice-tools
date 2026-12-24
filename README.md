@@ -128,12 +128,14 @@ Tools that compose or generate music using AI models.
 - **[JEN-1](https://www.jenmusic.ai/)** - Universal high-fidelity music generation model with text-guided capabilities. (Research)
 - **[Beatoven.ai](https://www.beatoven.ai/)** - AI music generation tool that composes mood-based, royalty-free background music for content. (Freemium)
 - **[Loudly](https://www.loudly.com/)** - AI music generator creating royalty-free tracks with customizable arrangement and duration. (Freemium)
+- **[Play HT AI Music & Stem Splitter](https://playht.app/ai-music)** - Browser AI music generator and vocal/instrumental stem splitter with MP3 and WAV export. (Freemium)
 
 ## Audio Enhancement
 
 Tools that improve audio quality by removing noise, enhancing clarity, or upscaling.
 
 - **[Adobe Podcast (Enhance Speech)](https://podcast.adobe.com/)** - AI-powered audio enhancement that makes voice recordings sound professionally recorded in a studio. (Free)
+- **[Play HT Voice Isolator](https://playht.app/voice-isolator)** - Browser-based AI voice isolator that removes background noise, wind, echo, and background music from audio and video files. (Freemium)
 - **[Descript Studio Sound](https://www.descript.com/studio-sound)** - One-click audio enhancement that removes background noise and boosts voice quality. (Commercial / Freemium)
 - **[Krisp](https://krisp.ai/)** - AI noise cancellation app for calls and recordings that removes background noise, voices, and echo. (Freemium)
 - **[NVIDIA Broadcast](https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/)** - AI-powered noise removal, room echo removal, and virtual background for streaming and calls. (Free / Requires NVIDIA GPU)
@@ -179,6 +181,7 @@ Tools for generating sound effects, foley, and audio textures using AI.
 
 - **[ElevenLabs Sound Effects](https://elevenlabs.io/sound-effects)** - AI sound effect generator that creates custom audio from text descriptions. (Commercial / Freemium)
 - **[Stable Audio](https://www.stableaudio.com/)** - Stability AI's model for generating music and sound effects from text prompts. (Commercial / Free Tier)
+- **[Play HT Sound Effects](https://playht.app/sound-effects)** - Text-to-SFX generator creating custom 0.5s-30s royalty-free sound effects and seamless ambient loops in the browser. (Freemium)
 - **[AudioCraft](https://github.com/facebookresearch/audiocraft)** - Meta's open-source audio generation library including AudioGen for sound effects from text. (Open Source)
 - **[Make-An-Audio](https://github.com/Text-to-Audio/Make-An-Audio)** - Text-to-audio generation model creating diverse audio content from text descriptions. (Open Source)
 - **[PicoAudio](https://github.com/stanford-crfm/picoaudio)** - Lightweight audio generation model for creating sound effects and audio events. (Open Source)
