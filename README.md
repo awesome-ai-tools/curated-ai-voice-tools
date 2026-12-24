@@ -65,6 +65,7 @@ Tools that convert text into natural-sounding speech using AI.
 - **[Google Cloud Text-to-Speech](https://cloud.google.com/text-to-speech)** - Google's neural network-powered TTS with 220+ voices across 40+ languages. (Commercial / Free Tier)
 - **[Amazon Polly](https://aws.amazon.com/polly/)** - AWS service that turns text into lifelike speech with neural and standard voices in dozens of languages. (Commercial / Free Tier)
 - **[Azure AI Speech](https://azure.microsoft.com/en-us/products/ai-services/text-to-speech)** - Microsoft's speech service with 400+ neural voices, custom voice creation, and SSML support. (Commercial / Free Tier)
+- **[LOVO AI](https://lovoai.app/)** - Browser-based AI voice studio with 655+ realistic voices across 85 languages, Expressive Tone controls, Multi-Speaker Dialogue in one MP3, voice cloning, and local browser video editor. (Commercial / Freemium)
 - **[Coqui TTS](https://github.com/coqui-ai/TTS)** - Deep learning toolkit for text-to-speech, with pretrained models in 1100+ languages. (Open Source)
 - **[Bark](https://github.com/suno-ai/bark)** - Transformer-based text-to-audio model that can generate realistic speech, music, and sound effects. (Open Source)
 - **[XTTS](https://github.com/coqui-ai/TTS)** - Cross-lingual text-to-speech model supporting voice cloning with just a 6-second sample in 17 languages. (Open Source)
