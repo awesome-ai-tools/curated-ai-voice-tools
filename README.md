@@ -156,6 +156,7 @@ Platforms and APIs for building voice-enabled applications and conversational AI
 - **[Hume AI](https://www.hume.ai/)** - Empathic voice AI API that understands and generates speech with emotional intelligence. (Commercial / Free Tier)
 - **[Cartesia](https://cartesia.ai/)** - Ultra-fast voice API with streaming speech synthesis under 100ms latency for real-time applications. (Commercial / Free Tier)
 - **[Pipecat](https://github.com/pipecat-ai/pipecat)** - Open-source framework for building voice and multimodal conversational AI agents. (Open Source)
+- * [voice-pipes](https://github.com/myned-ai/voice-pipes) - Modular real-time conversational voice AI runtime written in Rust (`#![forbid(unsafe_code)]`) with WebSocket streaming, instant barge-in, 20+ local/cloud plugins, and per-turn Gantt observability. (Source Available / BUSL-1.1)
 - **[Deepgram Aura](https://deepgram.com/aura)** - Text-to-speech API optimized for real-time AI agent conversations with natural-sounding voices. (Commercial / Free Tier)
 
 ## Podcast & Audio Tools
